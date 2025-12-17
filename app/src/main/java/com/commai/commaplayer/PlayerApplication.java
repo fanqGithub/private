@@ -19,4 +19,6 @@ public class PlayerApplication extends Application {
         DBManager.get().init(this);
     }
 
+    //hao
+
 }
